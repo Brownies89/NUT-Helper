@@ -1,5 +1,11 @@
 # NUT-Helper
 
+![License](https://img.shields.io/github/license/Brownies89/NUT-Helper)
+![PHP](https://img.shields.io/badge/PHP-8.4-777BB4)
+![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20)
+![React](https://img.shields.io/badge/React-19-61DAFB)
+![Status](https://img.shields.io/badge/status-in%20development-orange)
+
 NUT-Helper is an open-source web application that simplifies the creation, validation and troubleshooting of Network UPS Tools (NUT) configurations.
 
 ## 🚀 Features
